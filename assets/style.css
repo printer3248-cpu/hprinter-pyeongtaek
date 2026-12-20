@@ -228,3 +228,9 @@ tbody td:last-child{white-space:nowrap;font-weight:800;color:var(--brand)}
   .callbar .c2{background:var(--ink);color:#fff}
   body{padding-bottom:62px}
 }
+
+/* 운영 기준(A/S·토너·대체기·단기 렌탈) 블록 */
+.std-block{margin-top:28px;padding-top:28px;border-top:1px solid var(--line)}
+.std-block .section-head{margin-bottom:18px}
+.std-block .section-head h2{font-size:clamp(20px,2.3vw,26px)}
+.std-block .table-note{margin-top:12px}

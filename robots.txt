@@ -1,6 +1,33 @@
 User-agent: *
 Allow: /
 
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
 Sitemap: https://pyeongtaek.hprinter.co.kr/sitemap.xml
 
 #DaumWebMasterTool:8ae5ced6823b6cafabbc4924f7753cc10a6f82aa114c2140868ddc5e1ff1eb93:ubzIveTGtsxhBV8rQHuYmA==

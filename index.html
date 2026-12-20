@@ -198,7 +198,7 @@
           ],
           "opens": "09:00",
           "closes": "18:00",
-          "description": "상담·방문 수리 시간 (평일 09:00~18:00, 전국 지점 방문 수리)"
+          "description": "상담·방문 수리 시간 (평일 09:00~18:00, 낮 12시 이전 접수 건 당일 방문·낮 12시 이후 접수 건 익일 방문, 전국 지점 방문 수리)"
         }
       ],
       "parentOrganization": {
@@ -224,7 +224,7 @@
           "name": "포승 물류센터 현장에도 A/S가 되나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "포승·청북의 산업단지와 물류센터를 직접 방문합니다. 출장비는 무료이고, 현장 담당자 연락처를 알려 주시면 방문 일정을 맞춰 잡습니다. 수리·상담 시간은 평일 09:00~18:00입니다."
+            "text": "포승·청북의 산업단지와 물류센터를 직접 방문합니다. 출장비는 무료이고, 현장 담당자 연락처를 알려 주시면 방문 일정을 맞춰 잡습니다. 수리·상담 시간은 평일 09:00~18:00이며, 낮 12시(정오) 이전 접수 건은 당일 방문, 낮 12시 이후 접수 건은 익일 방문합니다."
           }
         },
         {
@@ -264,7 +264,31 @@
           "name": "평택 외 다른 지역도 방문 수리가 가능한가요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "네. 전국 렌탈 및 전국 지점 방문 수리가 가능합니다. 수리·상담 시간은 평일 09:00~18:00이며, 전화·원격 지원 후 기사가 방문합니다."
+            "text": "네. 전국 렌탈 및 전국 지점 방문 수리가 가능합니다. 수리·상담 시간은 평일 09:00~18:00이며, 낮 12시(정오) 이전 접수 건은 당일 방문, 낮 12시 이후 접수 건은 익일 방문합니다. 전화·원격 지원 후 기사가 방문합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "A/S를 접수하면 언제 방문하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "평일 09:00~18:00 운영하며, 낮 12시(정오) 이전 접수 건은 당일 방문, 낮 12시 이후 접수 건은 익일 방문합니다. 전화·원격으로 증상을 먼저 확인한 뒤 기사가 방문하고, 수리가 오래 걸릴 경우 대체기 교체를 지원합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "토너·소모품은 어떻게 받나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "정품 토너·잉크·드럼 등 소모품은 렌탈료에 포함되어 무상으로 지원합니다(용지 제외). 기본은 택배로 발송하고, 급한 경우 직접 방문해 전달합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "단기 렌탈이나 약정 만료 후 교체도 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "복합기 단기 렌탈은 최소 6개월부터 가능하며 설치비·출장비·회수비가 무료입니다. 약정 만료 교체 고객은 기존 장비 철수와 새 장비 설치 일정을 맞춰 끊김 없이 교체할 수 있습니다."
           }
         }
       ]
@@ -332,6 +356,7 @@
       <a href="#industries">업종별 추천</a>
       <a href="#price">추천 기종</a>
       <a href="#include">렌탈 조건</a>
+      <a href="#standard">A/S 기준</a>
       <a href="#cases">설치 사례</a>
       <a href="#faq">자주 묻는 질문</a>
     </nav>
@@ -350,6 +375,7 @@
       <li>고덕신도시·평택역·소사벌·송탄·포승 전역 방문 설치</li>
       <li>설치비·방문 A/S 출장비 0원</li>
       <li>토너·잉크·드럼 무상 (용지 제외)</li>
+      <li>낮 12시 이전 A/S 접수 시 당일 방문 · 토너 기본 택배 발송 · 단기 렌탈 6개월부터(설치·출장·회수비 무료)</li>
       <li>A4·A3 컬러 복합기, 프린터 대여, 플로터 판매·렌탈</li>
       </ul>
       <div class="hero-actions">
@@ -377,7 +403,7 @@
     <div class="stats">
     <div class="stat"><b>3만 원</b><span>월 렌탈료 시작가</span><small>A4 무한잉크 복합기 기준</small></div>
     <div class="stat"><b>0원</b><span>설치비·A/S 출장비</span><small>용지값만 별도</small></div>
-    <div class="stat"><b>전국 렌탈</b><span>전국 지점 방문 수리</span><small>평일 09:00~18:00 · 전화·원격 후 기사 방문</small></div>
+    <div class="stat"><b>전국 렌탈</b><span>전국 지점 방문 수리</span><small>평일 09:00~18:00 · 낮 12시 이전 접수 당일 방문</small></div>
     <div class="stat"><b>3년</b><span>기본 약정 기간</span><small>2년·팩스 옵션 선택 가능</small></div>
     </div>
   </div>
@@ -584,9 +610,32 @@
         <div class="steps">
           <div class="step"><strong>견적 상담</strong><span>지역·업종·월 인쇄량에 맞춰 기종과 월 요금을 정리해 드립니다.</span></div>
           <div class="step"><strong>방문 설치</strong><span>설치비 없이 방문해 설치와 시운전, PC 연결을 마칩니다.</span></div>
-          <div class="step"><strong>사용 · A/S</strong><span>토너를 지원하고, 문제가 생기면 전화·원격 확인 후 기사가 방문합니다(평일 09:00~18:00 · 전국 지점 방문 수리).</span></div>
+          <div class="step"><strong>사용 · A/S</strong><span>토너·소모품은 기본 택배로 발송하고 긴급 시 직접 방문해 전달합니다. 문제가 생기면 전화·원격 확인 후 기사가 방문합니다(평일 09:00~18:00, 낮 12시 이전 접수 건 당일 방문·이후 접수 건 익일 방문). 수리가 오래 걸릴 경우 대체기를 지원합니다.</span></div>
         </div>
       </div>
+    </div>
+    <div class="std-block" id="standard">
+      <div class="section-head">
+        <span class="eyebrow">A/S · 토너 · 대체기 · 단기 렌탈 운영 기준</span>
+        <h2>평택 복합기렌탈 A/S 방문·소모품·단기 렌탈 기준</h2>
+        <p>상담 전에 확인하시는 A/S 방문, 토너·소모품 전달, 대체기 지원, 단기 렌탈, 약정 만료 교체 기준입니다. 평택 설치도 같은 기준으로 진행됩니다.</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="skip">평택 복합기렌탈 A/S·소모품·단기 렌탈 운영 기준</caption>
+          <thead>
+            <tr><th scope="col">구분</th><th scope="col">운영 기준</th></tr>
+          </thead>
+          <tbody>
+            <tr><td data-label="구분">A/S 방문</td><td data-label="운영 기준">평일 09:00~18:00 운영. 낮 12시(정오) 이전 접수 건은 당일 방문, 낮 12시 이후 접수 건은 익일 방문.</td></tr>
+            <tr><td data-label="구분">토너·소모품</td><td data-label="운영 기준">기본 택배 발송, 긴급 시 직접 방문 전달. 정품 토너·잉크·드럼 등 소모품 무상 지원(용지 제외).</td></tr>
+            <tr><td data-label="구분">대체기 지원</td><td data-label="운영 기준">수리가 오래 걸릴 경우 대체기 교체 지원.</td></tr>
+            <tr><td data-label="구분">복합기 단기 렌탈</td><td data-label="운영 기준">최소 6개월부터 가능. 설치비·출장비·회수비 무료.</td></tr>
+            <tr><td data-label="구분">약정 만료 교체</td><td data-label="운영 기준">기존 장비 철수·새 장비 설치 일정을 맞춰 끊김 없이 교체 가능.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">A/S 방문은 평일 09:00~18:00에 운영하며, 낮 12시(정오) 이전 접수 건은 당일 방문, 낮 12시 이후 접수 건은 익일 방문합니다. 모든 월 렌탈료는 부가세(VAT) 별도입니다.</p>
     </div>
   </div>
 </section>
@@ -634,7 +683,7 @@
     </details>
     <details>
       <summary><span class="q">Q</span><span>포승 물류센터 현장에도 A/S가 되나요?</span><span class="chev">▾</span></summary>
-      <div class="a">포승·청북의 산업단지와 물류센터를 직접 방문합니다. 출장비는 무료이고, 현장 담당자 연락처를 알려 주시면 방문 일정을 맞춰 잡습니다. 수리·상담 시간은 평일 09:00~18:00입니다.</div>
+      <div class="a">포승·청북의 산업단지와 물류센터를 직접 방문합니다. 출장비는 무료이고, 현장 담당자 연락처를 알려 주시면 방문 일정을 맞춰 잡습니다. 수리·상담 시간은 평일 09:00~18:00이며, 낮 12시(정오) 이전 접수 건은 당일 방문, 낮 12시 이후 접수 건은 익일 방문합니다.</div>
     </details>
     <details>
       <summary><span class="q">Q</span><span>물류센터라 거래명세서를 하루에 수백 장 뽑습니다.</span><span class="chev">▾</span></summary>
@@ -654,7 +703,19 @@
     </details>
     <details>
       <summary><span class="q">Q</span><span>평택 외 다른 지역도 방문 수리가 가능한가요?</span><span class="chev">▾</span></summary>
-      <div class="a">네. 전국 렌탈 및 전국 지점 방문 수리가 가능합니다. 수리·상담 시간은 평일 09:00~18:00이며, 전화·원격 지원 후 기사가 방문합니다.</div>
+      <div class="a">네. 전국 렌탈 및 전국 지점 방문 수리가 가능합니다. 수리·상담 시간은 평일 09:00~18:00이며, 낮 12시(정오) 이전 접수 건은 당일 방문, 낮 12시 이후 접수 건은 익일 방문합니다. 전화·원격 지원 후 기사가 방문합니다.</div>
+    </details>
+    <details>
+      <summary><span class="q">Q</span><span>A/S를 접수하면 언제 방문하나요?</span><span class="chev">▾</span></summary>
+      <div class="a">평일 09:00~18:00 운영하며, 낮 12시(정오) 이전 접수 건은 당일 방문, 낮 12시 이후 접수 건은 익일 방문합니다. 전화·원격으로 증상을 먼저 확인한 뒤 기사가 방문하고, 수리가 오래 걸릴 경우 대체기 교체를 지원합니다.</div>
+    </details>
+    <details>
+      <summary><span class="q">Q</span><span>토너·소모품은 어떻게 받나요?</span><span class="chev">▾</span></summary>
+      <div class="a">정품 토너·잉크·드럼 등 소모품은 렌탈료에 포함되어 무상으로 지원합니다(용지 제외). 기본은 택배로 발송하고, 급한 경우 직접 방문해 전달합니다.</div>
+    </details>
+    <details>
+      <summary><span class="q">Q</span><span>단기 렌탈이나 약정 만료 후 교체도 되나요?</span><span class="chev">▾</span></summary>
+      <div class="a">복합기 단기 렌탈은 최소 6개월부터 가능하며 설치비·출장비·회수비가 무료입니다. 약정 만료 교체 고객은 기존 장비 철수와 새 장비 설치 일정을 맞춰 끊김 없이 교체할 수 있습니다.</div>
     </details>
     </div>
   </div>
