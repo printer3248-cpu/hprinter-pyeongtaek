@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://pyeongtaek.hprinter.co.kr/sitemap.xml
+
+#DaumWebMasterTool:8ae5ced6823b6cafabbc4924f7753cc10a6f82aa114c2140868ddc5e1ff1eb93:ubzIveTGtsxhBV8rQHuYmA==
