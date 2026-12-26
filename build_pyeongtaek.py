@@ -23,6 +23,17 @@ import os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DOMAIN = "https://pyeongtaek.hprinter.co.kr"
+
+# Google Analytics 4 (2026-12-26 생성) — 마이프린터(hprinter.co.kr) 측정 ID. 평택 6개 페이지 공통 적용.
+GA4_SNIPPET = """<!-- Google tag (gtag.js) — GA4 마이프린터 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EZV12S2197"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-EZV12S2197');
+</script>
+"""
 PHONE = "010-2966-9719"
 TEL = "01029669719"
 KAKAO = "https://pf.kakao.com/_JBNxaj/chat"
@@ -804,7 +815,7 @@ def head(key):
 <script type="application/ld+json">
 {ld}
 </script>
-</head>"""
+{GA4_SNIPPET}</head>"""
 
 
 def wrap_page(key, main_html):
